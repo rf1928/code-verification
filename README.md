@@ -24,7 +24,7 @@ skipped.
 ## Install
 
 ```bash
-git clone https://github.com/USER/code-verification ~/.claude/skills/code-verification
+git clone https://github.com/RF1928/code-verification ~/.claude/skills/code-verification
 ```
 
 Claude Code discovers skills in `~/.claude/skills/`. It loads on demand, when the
